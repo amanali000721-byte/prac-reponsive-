@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ur">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PakB2B Wholesale Hub - Wholesale Market</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header / Navbar -->
+    <header class="bg-emerald-800 text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-4">
+            <div class="flex items-center space-x-3">
+                <i class="fa-solid font-bold text-3xl fa-store text-amber-400"></i>
+                <h1 class="text-2xl font-black tracking-wide">PakWholesale<span class="text-amber-400">B2B</span></h1>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="flex-1 max-w-md">
+                <div class="relative">
+                    <input type="text" id="searchInput" placeholder="Search 200+ Wholesale products, SKUs, cities..."
+                        class="w-full pl-10 pr-4 py-2 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3 top-3 text-gray-400"></i>
+                </div>
+            </div>
+
+            <!-- Cart / Inquiries Button -->
+            <div class="flex items-center space-x-4">
+                <button id="cartBtn"
+                    class="relative bg-amber-500 hover:bg-amber-600 text-emerald-950 font-bold px-4 py-2 rounded-lg flex items-center space-x-2 transition">
+                    <i class="fa-solid fa-boxes-packing"></i>
+                    <span>Wholesale Cart</span>
+                    <span id="cartCount"
+                        class="bg-emerald-900 text-white text-xs px-2 py-0.5 rounded-full ml-1">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="bg-emerald-900 text-white py-8 px-4 border-b-4 border-amber-400">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-2xl sm:text-4xl font-extrabold mb-2">Pakistan's Largest B2B Wholesale Marketplace</h2>
+            <p class="text-emerald-200 text-sm sm:text-base max-w-2xl mx-auto">Faisalabad Fabrics, Karachi Electronics,
+                Lahore Leather & Gujranwala Utensils — Direct Factory Prices.</p>
+        </div>
+    </section>
+
+    <!-- Main Content Container -->
+    <main class="max-w-7xl mx-auto px-4 py-8">
+
+        <!-- Controls: Filters & Sorting -->
+        <div
+            class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8 bg-white p-4 rounded-xl shadow-sm border border-gray-200">
+            <!-- Category Filter Buttons -->
+            <div id="categoryFilters" class="flex flex-wrap gap-2">
+                <button data-cat="all" class="cat-btn active">All (200)</button>
+                <button data-cat="Fabrics" class="cat-btn">Fabrics & Lawn</button>
+                <button data-cat="Electronics" class="cat-btn">Electronics</button>
+                <button data-cat="Home & Kitchen" class="cat-btn">Home & Kitchen</button>
+                <button data-cat="Beauty & Care" class="cat-btn">Beauty & Care</button>
+                <button data-cat="Leather & Bags" class="cat-btn">Leather Goods</button>
+            </div>
+
+            <!-- Sort Dropdown -->
+            <div class="flex items-center space-x-2 min-w-[200px]">
+                <label for="sortSelect" class="text-sm font-semibold text-gray-600">Sort By:</label>
+                <select id="sortSelect"
+                    class="border border-gray-300 rounded-md p-2 text-sm w-full focus:ring-2 focus:ring-emerald-600 focus:outline-none">
+                    <option value="default">Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="moq-low">MOQ: Low to High</option>
+                </select>
+            </div>
+        </div>

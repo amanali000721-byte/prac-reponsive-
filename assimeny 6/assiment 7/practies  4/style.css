@@ -1,0 +1,57 @@
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: #047857;
+    border-radius: 4px;
+}
+
+/* Category Filter Button Styles */
+.cat-btn {
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    background-color: #f3f4f6;
+    color: #374151;
+    transition: all 0.2s ease-in-out;
+    border: 1px solid #e5e7eb;
+    cursor: pointer;
+}
+
+.cat-btn:hover {
+    background-color: #e5e7eb;
+    color: #111827;
+}
+
+.cat-btn.active {
+    background-color: #065f46;
+    color: #ffffff;
+    border-color: #065f46;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Product Card Styling */
+.product-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* City Origin Tag */
+.origin-badge {
+    background-color: #fef3c7;
+    color: #92400e;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 12px;
+    text-transform: uppercase;
+}
